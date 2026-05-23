@@ -23,6 +23,18 @@
   </head>
   <body data-language="en">
     <header class="site-header">
+      <div class="reference-marquee" aria-hidden="true">
+        <div class="reference-marquee-track">
+          <span>Authenticated vintage</span>
+          <span>Asia resale network</span>
+          <span>Curated events</span>
+          <span>Partner inquiries open</span>
+          <span>Authenticated vintage</span>
+          <span>Asia resale network</span>
+          <span>Curated events</span>
+          <span>Partner inquiries open</span>
+        </div>
+      </div>
       <nav class="main-nav" aria-label="Primary navigation" data-aria-en="Primary navigation" data-aria-zh="主导航">
         <a class="brand" href="#top" aria-label="VERIFLY home" data-aria-en="VERIFLY home" data-aria-zh="VERIFLY 首页">
           <span class="brand-mark">VERIFLY</span>
@@ -49,21 +61,43 @@
           <a href="#vintage-events"><span class="lang lang-en">Events</span><span class="lang lang-zh">活动策展</span></a>
           <a href="#resale-network"><span class="lang lang-en">Network</span><span class="lang lang-zh">区域网络</span></a>
           <a href="#authentication-technology"><span class="lang lang-en">Technology</span><span class="lang lang-zh">鉴定科技</span></a>
-          <a href="#partnership" class="nav-action">
+          <a href="#partnership" class="nav-menu-partnership">
             <span class="lang lang-en">Partnership</span>
             <span class="lang lang-zh">合作联系</span>
           </a>
         </div>
 
-        <div class="language-toggle" aria-label="Language" data-aria-en="Language" data-aria-zh="语言">
-          <button type="button" class="is-active" data-language-button="en" aria-pressed="true">EN</button>
-          <button type="button" data-language-button="zh" aria-pressed="false">中文</button>
+        <div class="nav-tools">
+          <a href="#partnership" class="nav-action">
+            <span class="lang lang-en">Partnership</span>
+            <span class="lang lang-zh">合作联系</span>
+          </a>
+
+          <div class="language-toggle" aria-label="Language" data-aria-en="Language" data-aria-zh="语言">
+            <button type="button" class="is-active" data-language-button="en" aria-pressed="true">EN</button>
+            <button type="button" data-language-button="zh" aria-pressed="false">中文</button>
+          </div>
         </div>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero">
+      <section class="hero collection-hero">
+        <figure class="hero-media">
+          <img
+            src="./assets/editorial-archive.png"
+            alt="Editorial still life with a vintage bag, archive display, magnifier, and textile sample"
+            data-alt-en="Editorial still life with a vintage bag, archive display, magnifier, and textile sample"
+            data-alt-zh="包含复古包袋、档案展示、放大镜和面料样本的编辑感静物图"
+            width="1400"
+            height="1000"
+          >
+          <figcaption>
+            <span class="lang lang-en">Archive fashion, authentication, and curated resale in one business layer.</span>
+            <span class="lang lang-zh">将复古时装、鉴定科技与策展型流通放在同一业务层里呈现。</span>
+          </figcaption>
+        </figure>
+
         <div class="hero-copy">
           <p class="section-kicker">
             <span class="lang lang-en">Second-hand Luxury · Vintage Fashion · Cross-border Resale</span>
@@ -113,21 +147,6 @@
             </div>
           </dl>
         </div>
-
-        <figure class="hero-media">
-          <img
-            src="./assets/editorial-archive.png"
-            alt="Editorial still life with a vintage bag, archive display, magnifier, and textile sample"
-            data-alt-en="Editorial still life with a vintage bag, archive display, magnifier, and textile sample"
-            data-alt-zh="包含复古包袋、档案展示、放大镜和面料样本的编辑感静物图"
-            width="1400"
-            height="1000"
-          >
-          <figcaption>
-            <span class="lang lang-en">Archive fashion, authentication, and curated resale in one business layer.</span>
-            <span class="lang lang-zh">将复古时装、鉴定科技与策展型流通放在同一业务层里呈现。</span>
-          </figcaption>
-        </figure>
       </section>
 
       <section id="about" class="section about-section">
@@ -201,8 +220,19 @@
           </p>
         </div>
 
+        <div class="catalog-filter-row" aria-label="Business collection controls">
+          <p>
+            <span class="lang lang-en">Filter and sort</span>
+            <span class="lang lang-zh">浏览与筛选</span>
+          </p>
+          <p>
+            <span class="lang lang-en">4 platform lines</span>
+            <span class="lang lang-zh">4 个平台方向</span>
+          </p>
+        </div>
+
         <div class="business-grid">
-          <article class="business-card">
+          <article class="business-card collection-card">
             <span class="card-index">01</span>
             <h3><span class="lang lang-en">Cross-border Resale</span><span class="lang lang-zh">跨境流通</span></h3>
             <p>
@@ -215,7 +245,7 @@
               </span>
             </p>
           </article>
-          <article class="business-card">
+          <article class="business-card collection-card">
             <span class="card-index">02</span>
             <h3><span class="lang lang-en">Curated Vintage Events</span><span class="lang lang-zh">复古活动策展</span></h3>
             <p>
@@ -228,7 +258,7 @@
               </span>
             </p>
           </article>
-          <article class="business-card">
+          <article class="business-card collection-card">
             <span class="card-index">03</span>
             <h3><span class="lang lang-en">Authentication Technology</span><span class="lang lang-zh">鉴定科技</span></h3>
             <p>
@@ -240,7 +270,7 @@
               </span>
             </p>
           </article>
-          <article class="business-card">
+          <article class="business-card collection-card">
             <span class="card-index">04</span>
             <h3>
               <span class="lang lang-en">Market Intelligence & Advisory</span>
