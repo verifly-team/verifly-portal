@@ -99,7 +99,7 @@ if (partnershipForm) {
         : "Thank you. Your inquiry is ready to send in your email client.";
     }
 
-    window.location.href = `mailto:hello@verifly-portal.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hello@verifly-ai.com?subject=${subject}&body=${body}`;
   });
 }
 
