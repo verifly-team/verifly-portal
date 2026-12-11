@@ -22,6 +22,8 @@ check_file "$root_dir/index.html"
 check_file "$root_dir/styles.css"
 check_file "$root_dir/script.js"
 check_file "$root_dir/.nojekyll"
+check_file "$root_dir/assets/fonts/harmonyos-sans-sc-medium.woff2"
+check_file "$root_dir/assets/fonts/LICENSE-HarmonyOS-Sans.txt"
 
 check_contains "$root_dir/index.html" "Connecting Vintage Culture"
 check_contains "$root_dir/index.html" "cross-border platform"
@@ -47,6 +49,10 @@ check_contains "$root_dir/styles.css" ".reference-marquee"
 check_contains "$root_dir/styles.css" ".collection-hero"
 check_contains "$root_dir/styles.css" ".catalog-filter-row"
 check_contains "$root_dir/styles.css" ".language-toggle"
+check_contains "$root_dir/styles.css" '@font-face'
+check_contains "$root_dir/styles.css" 'font-family: "HarmonyOS Sans SC"'
+check_contains "$root_dir/styles.css" '--font-display: "Avenir Next Condensed"'
+check_contains "$root_dir/styles.css" '--font-body: "Avenir Next", "HarmonyOS Sans SC"'
 check_contains "$root_dir/script.js" "languageButtons"
 check_contains "$root_dir/script.js" "partnershipForm"
 

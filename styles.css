@@ -11,11 +11,19 @@
   --color-sage: #536456;
   --color-charcoal: #252321;
   --shadow-soft: 0 20px 55px rgba(42, 32, 23, 0.08);
-  --font-display: Georgia, "Times New Roman", "Noto Serif SC", serif;
-  --font-body: "Avenir Next", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-display: "Avenir Next Condensed", "Avenir Next", "OPPO Sans 4.0", "Arial Narrow", "HarmonyOS Sans SC", "PingFang SC", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Avenir Next", "HarmonyOS Sans SC", "OPPO Sans 4.0", "PingFang SC", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
   --max-width: 1200px;
   --header-height: 82px;
   color-scheme: light;
+}
+
+@font-face {
+  font-family: "HarmonyOS Sans SC";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./assets/fonts/harmonyos-sans-sc-medium.woff2") format("woff2");
 }
 
 * {
