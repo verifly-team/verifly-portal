@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  APP_DIR: /verifly/verifly-portal
+  APP_DIR: /verifly/verifly-portal/public
   SSH_USER: ${{ secrets.ALIYUN_USER || 'deploy' }}
   SSH_PORT: ${{ secrets.ALIYUN_PORT || '22' }}
 

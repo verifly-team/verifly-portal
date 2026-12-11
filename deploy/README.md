@@ -6,11 +6,15 @@
 push main → GitHub Actions 构建 dist → SSH/rsync 到 ECS → 发布后检查
 ```
 
-站点根目录：
+项目目录与网站根目录：
 
 ```text
 /verifly/verifly-portal
+└── public
 ```
+
+CI 只写入 `/verifly/verifly-portal/public`，宝塔站点根目录也指向这个目录。
+其他项目目录都保持在根目录的 `/verifly` 下，不写到系统其他位置。
 
 域名解析由站点负责人另行配置。本仓库不写 `CNAME`，也不绑定 GitHub Pages
 自定义域名。
@@ -22,7 +26,7 @@ push main → GitHub Actions 构建 dist → SSH/rsync 到 ECS → 发布后检�
 | 项目 | 填什么 |
 | --- | --- |
 | 域名 | 等 DNS 配好后再填正式域名和 `www` |
-| 根目录 | `/verifly/verifly-portal` |
+| 根目录 | `/verifly/verifly-portal/public` |
 | PHP 版本 | 纯静态 |
 | 数据库 / FTP | 都不建 |
 
@@ -35,11 +39,10 @@ SSH key 和 GitHub Secrets，只需要新建站点目录并单独配置域名。
 
 ```bash
 useradd --create-home --shell /bin/bash deploy
-chown -R deploy:deploy /verifly/verifly-portal
-chmod 755 /verifly/verifly-portal
+install -d -m 755 -o deploy -g deploy /verifly/verifly-portal/public
 ```
 
-已经有 `deploy` 用户时，只执行后两行。
+已经有 `deploy` 用户时，只执行 `install` 这一行。
 
 ## 三、本地生成密钥
 
